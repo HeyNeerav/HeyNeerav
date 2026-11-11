@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Neerav Gupta</h1>
 
 <h3 align="center">
-  Backend-focused Full-Stack Developer
+  Full-Stack Developer | Backend Engineering & Product Development
 </h3>
 
 <p align="center">
