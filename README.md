@@ -20,7 +20,7 @@
 ### 🛠️ Languages & Technologies
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,nodejs,express,postgres,prisma,mongodb,redis,tailwind,docker,git,github,linux&perline=8" />
+  <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,nodejs,express,postgres,mongodb,redis,tailwind,docker,git,github,linux&perline=8" />
 </p>
 
 ---
