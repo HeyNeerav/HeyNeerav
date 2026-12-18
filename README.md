@@ -1,12 +1,13 @@
+
 <h1 align="center">Hi 👋, I'm Neerav Gupta</h1>
 
 <h3 align="center">
-  Full-Stack Developer | Backend Engineering & Product Development
+  Full-Stack Developer | Backend, Systems & Product Development
 </h3>
 
 <p align="center">
-  I build full-stack applications and backend systems with a focus on
-  real-time applications, APIs, and scalable architecture.
+  I build full-stack applications and backend systems, with an interest in
+  networking, distributed systems, and understanding how things work under the hood.
 </p>
 
 <p align="center">
@@ -17,10 +18,18 @@
 
 ---
 
+### 🔭 Currently Exploring
+
+- Go and systems programming
+- Networking and distributed systems
+- LLM infrastructure and AI engineering
+
+---
+
 ### 🛠️ Languages & Technologies
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,nodejs,express,postgres,mongodb,redis,tailwind,docker,git,github,linux&perline=8" />
+  <img src="https://skillicons.dev/icons?i=go,ts,js,nextjs,react,nodejs,express,tailwind,postgres,mongodb,redis,docker,git,github,linux,bash&perline=8" />
 </p>
 
 ---
