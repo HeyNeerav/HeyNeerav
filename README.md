@@ -1,39 +1,63 @@
 
-<h1 align="center">Hi 👋, I'm Neerav Gupta</h1>
+<h1 align="center">Hey, I'm Neerav 👋</h1>
 
 <h3 align="center">
-  Full-Stack Developer | Backend, Systems & Product Development
+  Backend-leaning Developer | Systems & Product Engineering
 </h3>
 
 <p align="center">
-  I build full-stack applications and backend systems, with an interest in
-  networking, distributed systems, and understanding how things work under the hood.
+  I like building things and figuring out how they work under the hood —
+  from TCP sockets and networking to distributed systems and full-stack products.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/HeyNeerav/">LinkedIn</a> •
-  <a href="https://HeyNeerav.tech">Portfolio</a> •
-  <a href="mailto:neerav.hey@gmail.com">Email</a>
+  <a href="https://www.linkedin.com/in/heyneerav/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://x.com/heyneerav_">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+  </a>
+  <a href="https://www.youtube.com/@NHeroOP">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+  </a>
+  <a href="https://instagram.com/hey.neerav">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="https://heyneerav.tech">
+    <img src="https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=firefoxbrowser&logoColor=white" />
+  </a>
+  <a href="mailto:neerav.hey@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 </p>
 
 ---
 
-### 🔭 Currently Exploring
+### ⚡ What I'm Up To
 
-- Go and systems programming
-- Networking and distributed systems
-- LLM infrastructure and AI engineering
+- Building backend systems and experimenting with Go.
+- Exploring networking, distributed systems & infrastructure.
+- Learning about LLMs and AI engineering.
+- Turning random ideas into actual products.
 
 ---
 
-### 🛠️ Languages & Technologies
+### 🛠️ Tech Stack
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=go,ts,js,nextjs,react,nodejs,express,tailwind,postgres,mongodb,redis,docker,git,github,linux,bash&perline=8" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=go,ts,js,nextjs,react,nodejs,express,postgres,mongodb,redis,docker,git,github,linux,bash&perline=8" />
 </p>
 
 ---
 
-### 📫 Contact
+### 🎧 Beyond the Terminal
 
-- Email: **neerav.hey@gmail.com**
+- 🎵 Paramore is my comfort band. Also into 2000s pop and pop-rock, with a rotating mix of artists like Hilary Duff, Nelly Furtado, Gwen Stefani and Lily Allen. Recently getting into Sienna Spiro.
+- 🎬 Cinephile — psychological thrillers, sci-fi, rom-coms and everything in between.
+- 🎮 Occasionally playing VALORANT.
+
+---
+
+<p align="center">
+  <i>Building things, breaking things, figuring out why.</i>
+</p>
