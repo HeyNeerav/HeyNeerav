@@ -38,7 +38,6 @@
 - Building backend systems and experimenting with Go.
 - Exploring networking, distributed systems & infrastructure.
 - Learning about LLMs and AI engineering.
-- Turning random ideas into actual products.
 
 ---
 
