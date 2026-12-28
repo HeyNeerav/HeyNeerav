@@ -51,7 +51,7 @@
 
 ### 🎧 Beyond the Terminal
 
-- 🎵 Paramore is my comfort band. Also into 2000s pop and pop-rock, with a rotating mix of artists like Hilary Duff, Nelly Furtado, Gwen Stefani and Lily Allen. Recently getting into Sienna Spiro.
+- 🎵 Paramore is my comfort band. Also into 2000s pop and pop-rock, with a rotating mix of artists like Hilary Duff, Nelly Furtado, Gwen Stefani, Avril Lavigne and Lily Allen. Recently getting into Sienna Spiro.
 - 🎬 Cinephile — psychological thrillers, sci-fi, rom-coms and everything in between.
 - 🎮 Occasionally playing VALORANT.
 
